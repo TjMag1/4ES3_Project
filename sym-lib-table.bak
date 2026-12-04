@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "AOTA-B201610S3R3-101-T") (type "KiCad") (uri "${KIPRJMOD}/Components/AOTA-B201610S3R3-101-T/AOTA-B201610S3R3-101-T.kicad_sym") (options "") (descr ""))
+)
