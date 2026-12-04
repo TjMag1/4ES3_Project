@@ -3876,6 +3876,17 @@
 		)
 		(uuid "cd8ee83f-bcac-478a-915f-96bdda5eb4d2")
 	)
+	(text "Place capacitors close to noted MCU pins"
+		(exclude_from_sim no)
+		(at 102.87 100.33 0)
+		(effects
+			(font
+				(size 0.635 0.635)
+			)
+			(justify left bottom)
+		)
+		(uuid "01bc6b02-faed-4c1e-b77d-1c7f81b977af")
+	)
 	(text "Pin 44"
 		(exclude_from_sim no)
 		(at 107.188 259.08 0)
@@ -3992,7 +4003,7 @@
 		)
 		(uuid "73eb873e-68a1-4d05-af7c-a7c3524014f8")
 	)
-	(text "Decoupling Caps - 3.3V"
+	(text "Decoupling capacitors - 3.3V"
 		(exclude_from_sim no)
 		(at 13.97 242.57 0)
 		(effects
@@ -4090,7 +4101,7 @@
 		)
 		(uuid "b8130a89-d896-4744-90d9-71cdd66111b9")
 	)
-	(text "Power Supply - 1.1V Inductor"
+	(text "Power supply - 1.1V Inductor"
 		(exclude_from_sim no)
 		(at 102.87 52.07 0)
 		(effects
@@ -4126,7 +4137,7 @@
 		)
 		(uuid "f0688a40-aeb0-4301-9a3a-99738eadc6a7")
 	)
-	(text "Power Supply - 3.3V LDO"
+	(text "Power supply - 3.3V Low-dropout regulator"
 		(exclude_from_sim no)
 		(at 13.97 207.01 0)
 		(effects
@@ -4138,6 +4149,28 @@
 			(justify left top)
 		)
 		(uuid "f6331189-881f-4346-a748-72424399eaab")
+	)
+	(text "Place capacitors close to noted MCU pins"
+		(exclude_from_sim no)
+		(at 13.97 278.13 0)
+		(effects
+			(font
+				(size 0.635 0.635)
+			)
+			(justify left bottom)
+		)
+		(uuid "f8e4a743-4738-46cc-8cd0-b5efae040ba0")
+	)
+	(text "Place capacitors close to noted MCU pins"
+		(exclude_from_sim no)
+		(at 102.87 74.93 0)
+		(effects
+			(font
+				(size 0.635 0.635)
+			)
+			(justify left bottom)
+		)
+		(uuid "fdcd12f5-c02c-4bc8-b09e-21b09456c713")
 	)
 	(junction
 		(at 52.07 36.83)
