@@ -3614,6 +3614,121 @@
 			)
 			(embedded_fonts no)
 		)
+		(symbol "power:PWR_FLAG"
+			(power global)
+			(pin_numbers
+				(hide yes)
+			)
+			(pin_names
+				(offset 0)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(in_pos_files yes)
+			(duplicate_pin_numbers_are_jumpers no)
+			(property "Reference" "#FLG"
+				(at 0 1.905 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Value" "PWR_FLAG"
+				(at 0 3.81 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "Description" "Special symbol for telling ERC where power comes from"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(property "ki_keywords" "flag power"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_0"
+				(pin power_out line
+					(at 0 0 90)
+					(length 0)
+					(name ""
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
+			)
+			(symbol "PWR_FLAG_0_1"
+				(polyline
+					(pts
+						(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+					)
+					(stroke
+						(width 0)
+						(type default)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
 	)
 	(rectangle
 		(start 101.6 76.2)
@@ -4149,6 +4264,18 @@
 		(uuid "a9774afc-f90f-4f9f-818b-5c83cdd19950")
 	)
 	(junction
+		(at 143.51 62.23)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "aa5c64fa-05f5-4fef-9723-5b1ff9137762")
+	)
+	(junction
+		(at 35.56 196.85)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "b11cae64-351e-4ee7-8955-67c01926d2cc")
+	)
+	(junction
 		(at 49.53 264.16)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -4316,7 +4443,17 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 62.23) (xy 140.97 62.23)
+			(xy 34.29 196.85) (xy 35.56 196.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "10befdb0-1aab-41a2-ab28-b1973d102248")
+	)
+	(wire
+		(pts
+			(xy 135.89 62.23) (xy 144.78 62.23)
 		)
 		(stroke
 			(width 0)
@@ -4363,6 +4500,16 @@
 			(type default)
 		)
 		(uuid "214f7a28-2e63-4615-af25-603da70469c4")
+	)
+	(wire
+		(pts
+			(xy 54.61 132.08) (xy 57.15 132.08)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "220e05ba-77b9-4c39-8d3a-a0083abd3c30")
 	)
 	(wire
 		(pts
@@ -4723,16 +4870,6 @@
 			(type default)
 		)
 		(uuid "803b3061-13e7-4a12-9eb2-1e737d36855b")
-	)
-	(wire
-		(pts
-			(xy 54.61 132.08) (xy 57.15 132.08)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "809f3a78-e69f-41b4-994f-4a39022e4957")
 	)
 	(wire
 		(pts
@@ -5146,7 +5283,7 @@
 	)
 	(wire
 		(pts
-			(xy 58.42 157.48) (xy 72.39 157.48)
+			(xy 58.42 157.48) (xy 64.77 157.48)
 		)
 		(stroke
 			(width 0)
@@ -5455,7 +5592,7 @@
 		(uuid "a070233b-9b7c-48cf-a2d7-975146d14370")
 	)
 	(label "VBUS"
-		(at 72.39 157.48 180)
+		(at 64.77 157.48 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5595,7 +5732,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 129.54 166.878 90)
 			(hide yes)
 			(show_name no)
@@ -5638,6 +5775,85 @@
 			(project "4ES3_Project"
 				(path "/427b364c-cb93-44fe-a6c6-f5a66db4d372"
 					(reference "R8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 144.78 62.23 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "04180e22-71e1-4706-93aa-54eb83e447ed")
+		(property "Reference" "#FLG01"
+			(at 146.685 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 148.59 62.2299 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 144.78 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 144.78 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 144.78 62.23 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "15bd1c4f-1367-4430-a2c9-4d4b8b1c3096")
+		)
+		(instances
+			(project "4ES3_Project"
+				(path "/427b364c-cb93-44fe-a6c6-f5a66db4d372"
+					(reference "#FLG01")
 					(unit 1)
 				)
 			)
@@ -5743,7 +5959,7 @@
 				)
 			)
 		)
-		(property "Value" "12 MHz"
+		(property "Value" "ABM8-272-T3"
 			(at 133.35 24.13 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5753,7 +5969,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm"
 			(at 133.35 30.48 0)
 			(hide yes)
 			(show_name no)
@@ -5863,7 +6079,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 48.5648 256.54 0)
 			(hide yes)
 			(show_name no)
@@ -6020,7 +6236,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 25.4 71.628 90)
 			(hide yes)
 			(show_name no)
@@ -6383,7 +6599,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 90.4748 256.54 0)
 			(hide yes)
 			(show_name no)
@@ -6463,7 +6679,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "AOTA-B201610S3R3-101-T:IND_AOTA-B201610S_2p0x1p6x1p0_ABR"
 			(at 128.27 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -6485,7 +6701,7 @@
 				)
 			)
 		)
-		(property "Description" "Inductor"
+		(property "Description" "AOTA-B201610S3R3-101-T"
 			(at 128.27 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -6506,6 +6722,85 @@
 			(project "4ES3_Project"
 				(path "/427b364c-cb93-44fe-a6c6-f5a66db4d372"
 					(reference "L1")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 34.29 196.85 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "4fade7df-0a6e-4e1c-bebc-2c4438acae93")
+		(property "Reference" "#FLG02"
+			(at 32.385 196.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 30.48 196.8499 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 34.29 196.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 34.29 196.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 34.29 196.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "d6856d7b-bcfb-4167-817c-46aaa3a122d7")
+		)
+		(instances
+			(project "4ES3_Project"
+				(path "/427b364c-cb93-44fe-a6c6-f5a66db4d372"
+					(reference "#FLG02")
 					(unit 1)
 				)
 			)
@@ -6545,7 +6840,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 74.422 170.18 90)
 			(hide yes)
 			(show_name no)
@@ -6707,7 +7002,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 118.4148 256.54 0)
 			(hide yes)
 			(show_name no)
@@ -7264,7 +7559,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 115.8748 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -7344,7 +7639,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 116.84 117.348 90)
 			(hide yes)
 			(show_name no)
@@ -7426,7 +7721,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 131.1148 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -7508,7 +7803,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 74.6252 229.87 0)
 			(hide yes)
 			(show_name no)
@@ -7590,7 +7885,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 87.122 170.18 90)
 			(hide yes)
 			(show_name no)
@@ -7672,7 +7967,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 145.0848 86.36 0)
 			(hide yes)
 			(show_name no)
@@ -7754,7 +8049,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 134.9248 62.23 0)
 			(hide yes)
 			(show_name no)
@@ -8036,7 +8331,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 25.4 74.168 90)
 			(hide yes)
 			(show_name no)
@@ -8352,7 +8647,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 104.4448 256.54 0)
 			(hide yes)
 			(show_name no)
@@ -8395,6 +8690,164 @@
 			(project "4ES3_Project"
 				(path "/427b364c-cb93-44fe-a6c6-f5a66db4d372"
 					(reference "C15")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 148.59 138.43 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "ae54a5cb-5977-4690-bb96-7423edfb2e0a")
+		(property "Reference" "#FLG04"
+			(at 150.495 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 152.4 138.4299 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 148.59 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 148.59 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 148.59 138.43 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "07db8b64-3100-4e6a-be19-8a8657b805e4")
+		)
+		(instances
+			(project "4ES3_Project"
+				(path "/427b364c-cb93-44fe-a6c6-f5a66db4d372"
+					(reference "#FLG04")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:PWR_FLAG")
+		(at 64.77 157.48 270)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b1c95b0a-d424-4012-822d-ee8412dc988c")
+		(property "Reference" "#FLG03"
+			(at 66.675 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 68.58 157.4799 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 64.77 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 64.77 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 64.77 157.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "9bfcb004-a240-4e1a-878e-92718706c209")
+		)
+		(instances
+			(project "4ES3_Project"
+				(path "/427b364c-cb93-44fe-a6c6-f5a66db4d372"
+					(reference "#FLG03")
 					(unit 1)
 				)
 			)
@@ -8509,7 +8962,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 127 140.208 90)
 			(hide yes)
 			(show_name no)
@@ -8591,7 +9044,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 136.8552 146.05 0)
 			(hide yes)
 			(show_name no)
@@ -8719,7 +9172,7 @@
 	)
 	(symbol
 		(lib_id "power:+1V1")
-		(at 140.97 62.23 0)
+		(at 143.51 62.23 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8730,7 +9183,7 @@
 		(fields_autoplaced yes)
 		(uuid "bfb18c1a-b510-4ec8-9f68-f31057831f87")
 		(property "Reference" "#PWR09"
-			(at 140.97 66.04 0)
+			(at 143.51 66.04 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8741,7 +9194,7 @@
 			)
 		)
 		(property "Value" "+1V1"
-			(at 140.97 57.15 0)
+			(at 143.51 57.15 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8751,7 +9204,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 140.97 62.23 0)
+			(at 143.51 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8762,7 +9215,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 140.97 62.23 0)
+			(at 143.51 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8773,7 +9226,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+1V1\""
-			(at 140.97 62.23 0)
+			(at 143.51 62.23 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8827,7 +9280,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Resistor_SMD:R_0805_2012Metric"
 			(at 152.4 32.258 90)
 			(hide yes)
 			(show_name no)
@@ -8909,7 +9362,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 147.0152 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -9069,7 +9522,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 133.6548 256.54 0)
 			(hide yes)
 			(show_name no)
@@ -9307,7 +9760,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0805_2012Metric"
 			(at 41.6052 229.87 0)
 			(hide yes)
 			(show_name no)
@@ -9389,7 +9842,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 76.5048 256.54 0)
 			(hide yes)
 			(show_name no)
@@ -9469,7 +9922,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "LED_SMD:LED_0805_2012Metric"
 			(at 139.7 165.1 0)
 			(hide yes)
 			(show_name no)
@@ -9640,7 +10093,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
 			(at 119.0752 39.37 0)
 			(hide yes)
 			(show_name no)
@@ -9722,7 +10175,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 62.5348 256.54 0)
 			(hide yes)
 			(show_name no)
@@ -9882,7 +10335,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
 			(at 34.5948 256.54 0)
 			(hide yes)
 			(show_name no)
