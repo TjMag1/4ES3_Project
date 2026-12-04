@@ -1235,9 +1235,84 @@
 			(embedded_fonts no)
 		)
 	)
+	(rectangle
+		(start 12.7 12.7)
+		(end 101.6 127)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "c904b77d-8408-4aa4-8d73-d2bcfd94de4e")
+	)
+	(text "Microcontroller"
+		(exclude_from_sim no)
+		(at 13.97 13.97 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+				(thickness 0.254)
+				(bold yes)
+			)
+			(justify left top)
+		)
+		(uuid "aece4c35-e2cb-4f6c-9b5c-ae1677f6ab31")
+	)
+	(wire
+		(pts
+			(xy 24.13 85.09) (xy 31.75 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "271767e3-8e6c-4686-8882-7c67fe32be26")
+	)
+	(wire
+		(pts
+			(xy 24.13 57.15) (xy 31.75 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "906c943b-d517-413b-96cd-6b3b91d11dc8")
+	)
+	(wire
+		(pts
+			(xy 24.13 95.25) (xy 31.75 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d685c352-f8b9-47f1-bfa4-0ef5e5606d80")
+	)
+	(wire
+		(pts
+			(xy 24.13 46.99) (xy 31.75 46.99)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d7e9c977-2ad5-4303-9467-611e7777f3b7")
+	)
+	(wire
+		(pts
+			(xy 24.13 54.61) (xy 31.75 54.61)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f33c821f-38c4-4167-8e10-541d8c215606")
+	)
 	(symbol
 		(lib_id "MCU_RaspberryPi:RP2354A")
-		(at 142.24 96.52 0)
+		(at 57.15 69.85 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1248,7 +1323,7 @@
 		(fields_autoplaced yes)
 		(uuid "2b1d1836-3b29-4ab3-bd8a-7103b8c29771")
 		(property "Reference" "U1"
-			(at 144.3833 140.97 0)
+			(at 59.2933 114.3 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1259,7 +1334,7 @@
 			)
 		)
 		(property "Value" "RP2354A"
-			(at 144.3833 143.51 0)
+			(at 59.2933 116.84 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1270,7 +1345,7 @@
 			)
 		)
 		(property "Footprint" "Package_DFN_QFN:QFN-60-1EP_7x7mm_P0.4mm_EP3.4x3.4mm"
-			(at 142.24 96.52 0)
+			(at 57.15 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1281,7 +1356,7 @@
 			)
 		)
 		(property "Datasheet" "https://datasheets.raspberrypi.com/rp2350/rp2350-datasheet.pdf"
-			(at 142.24 96.52 0)
+			(at 57.15 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1292,7 +1367,7 @@
 			)
 		)
 		(property "Description" "A microcontroller by Raspberry Pi, dual CPU architecture (ARM Cortex-M33 / RISC-V Hazard3), 150MHz, 2MB flash, 520KB SRAM, 12 PIO state machines, VQFN-60"
-			(at 142.24 96.52 0)
+			(at 57.15 69.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1303,7 +1378,7 @@
 			)
 		)
 		(property private "KLC_S4.2_DVDD" "Not a standalone power converter; internal on-chip voltage regulator for digital core supply; DVDD is the digital core power supply, should be placed next to voltage regulator output."
-			(at 142.24 99.06 0)
+			(at 57.15 72.39 0)
 			(hide yes)
 			(show_name yes)
 			(do_not_autoplace no)
@@ -1314,7 +1389,7 @@
 			)
 		)
 		(property private "KLC_S4.2_VREG_LX" "Should be placed next to DVDD."
-			(at 142.24 99.06 0)
+			(at 57.15 72.39 0)
 			(hide yes)
 			(show_name yes)
 			(do_not_autoplace no)
